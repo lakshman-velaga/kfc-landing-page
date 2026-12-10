@@ -6,7 +6,7 @@ const Navbar = () => {
     <nav className="navbar">
       <img src={logo} alt="KFC logo" />
       <ul>
-        <li>MENU</li>
+        <li><a href="#menu">MENU</a></li>
         <li>LOCATION</li>
         <li>ABOUT</li>
         <li>CONTACT</li>
