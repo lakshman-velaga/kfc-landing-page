@@ -2,9 +2,10 @@
 
 A responsive landing page built with React and Vite.
 
-🔗 **Live demo:** [https://kfc-landing-page-swart.vercel.app]
+🔗 **Live demo:** [KFC Landing Page](https://kfc-landing-page-swart.vercel.app/)
 
 ## Features
+- Sample menu section linked from the hero and navigation
 - Animated navbar and hero section
 - Fully responsive layout for mobile and desktop
 - Reusable React components (Navbar, Hero)

@@ -8,6 +8,14 @@ const App = () => {
     <div>
       <Navbar />
       <Hero />
+      <section id="menu" className="sample-menu" aria-labelledby="menu-title">
+        <h2 id="menu-title">Sample menu</h2>
+        <ul>
+          <li>Fried chicken bucket</li>
+          <li>Chicken burger</li>
+          <li>Fries</li>
+        </ul>
+      </section>
     </div>
   )
 }

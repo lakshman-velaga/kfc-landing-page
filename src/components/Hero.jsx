@@ -15,7 +15,7 @@ const Hero = () => {
         </p>
         <div className="btns">
           <button className="btn1">ORDER NOW</button>
-          <button className="btn2">VIEW MENU</button>
+          <a className="btn2" href="#menu">VIEW MENU</a>
         </div>
         <div className="social">
           <span className="social-1">Also Available on</span>
